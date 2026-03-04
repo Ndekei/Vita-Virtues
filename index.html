@@ -1,0 +1,691 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Vita Virtues — Insurance, Reinvented</title>
+  <meta name="description"
+    content="Vita Virtues is the intelligent insurtech platform empowering brokers to quote any product, from any insurer, in under 15 seconds." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Playfair+Display:ital,wght@0,400;0,500;0,600;0,700;1,400;1,500&display=swap"
+    rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+
+<body>
+
+  <!-- ════════════════════════ SCROLL PROGRESS ════════════════════════ -->
+  <div class="scroll-progress" id="scrollProgress"></div>
+
+  <!-- ════════════════════════ NAVIGATION ════════════════════════ -->
+  <nav class="navbar" id="navbar">
+    <div class="nav-inner">
+      <a href="#" class="nav-logo" aria-label="Vita Virtues Home">
+        <img src="logo-mark.svg" alt="Vita Virtues" class="logo-icon">
+        <span class="logo-text">VITAVIRTUES</span>
+      </a>
+      <ul class="nav-links" id="navLinks">
+        <li><a href="#why">Why Us</a></li>
+        <li><a href="#products">Products</a></li>
+        <li><a href="#results">Results</a></li>
+        <li><a href="#about">About</a></li>
+      </ul>
+      <a href="#demo" class="nav-cta">Request Demo</a>
+      <button class="nav-hamburger" id="navHamburger" aria-label="Toggle navigation">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </nav>
+
+  <!-- Mobile overlay -->
+  <div class="mobile-menu" id="mobileMenu">
+    <ul class="mobile-nav-links">
+      <li><a href="#why">Why Us</a></li>
+      <li><a href="#products">Products</a></li>
+      <li><a href="#results">Results</a></li>
+      <li><a href="#about">About</a></li>
+      <li><a href="#demo" class="mobile-cta">Request a Demo</a></li>
+    </ul>
+  </div>
+
+  <!-- ════════════════════════ HERO ════════════════════════ -->
+  <section class="hero" id="hero">
+    <div class="hero-ambient">
+      <div class="ambient-orb orb-1"></div>
+      <div class="ambient-orb orb-2"></div>
+    </div>
+    <div class="hero-content">
+      <div class="hero-text">
+        <p class="hero-eyebrow reveal">The Future of Insurtech</p>
+        <h1 class="hero-headline reveal">
+          Insurance,<br /><span class="gold-text">reinvented.</span>
+        </h1>
+        <p class="hero-sub reveal">
+          The intelligent platform that empowers brokers to quote any product, from any insurer, in under 15 seconds.
+        </p>
+        <div class="hero-ctas reveal">
+          <a href="#demo" class="btn btn-gold">
+            <span>Request a Demo</span>
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
+              stroke-linecap="round" stroke-linejoin="round">
+              <path d="M5 12h14" />
+              <path d="m12 5 7 7-7 7" />
+            </svg>
+          </a>
+          <a href="#why" class="btn btn-ghost">Learn More</a>
+        </div>
+      </div>
+      <div class="hero-visual reveal">
+        <div class="hero-card-stack">
+          <!-- Floating abstract dashboard card -->
+          <div class="float-card card-main">
+            <div class="card-header-bar">
+              <div class="card-dots"><span></span><span></span><span></span></div>
+              <span class="card-label">SalesLabb Dashboard</span>
+            </div>
+            <div class="card-body">
+              <div class="card-stat-row">
+                <div class="mini-stat">
+                  <span class="mini-stat-label">Quotes Today</span>
+                  <span class="mini-stat-value">1,248</span>
+                </div>
+                <div class="mini-stat">
+                  <span class="mini-stat-label">Avg. Time</span>
+                  <span class="mini-stat-value gold-text">12s</span>
+                </div>
+                <div class="mini-stat">
+                  <span class="mini-stat-label">Coverage</span>
+                  <span class="mini-stat-value">98%</span>
+                </div>
+              </div>
+              <div class="card-chart">
+                <div class="chart-bar" style="--h:40%"></div>
+                <div class="chart-bar" style="--h:65%"></div>
+                <div class="chart-bar" style="--h:50%"></div>
+                <div class="chart-bar" style="--h:80%"></div>
+                <div class="chart-bar" style="--h:60%"></div>
+                <div class="chart-bar" style="--h:90%"></div>
+                <div class="chart-bar" style="--h:70%"></div>
+              </div>
+              <div class="card-rows">
+                <div class="card-row"><span class="row-dot best"></span><span class="row-label"></span><span
+                    class="row-val">$2,450</span><span class="row-badge best">Best</span></div>
+                <div class="card-row"><span class="row-dot"></span><span class="row-label"></span><span
+                    class="row-val">$2,780</span><span class="row-badge"></span></div>
+                <div class="card-row"><span class="row-dot"></span><span class="row-label"></span><span
+                    class="row-val">$3,120</span><span class="row-badge"></span></div>
+              </div>
+            </div>
+          </div>
+          <!-- Small floating accent card -->
+          <div class="float-card card-accent">
+            <span class="accent-icon">⚡</span>
+            <span class="accent-label">Quote Generated</span>
+            <span class="accent-time">Just now</span>
+          </div>
+        </div>
+      </div>
+    </div>
+    <div class="hero-scroll-cue reveal">
+      <div class="scroll-line"></div>
+      <span>Scroll</span>
+    </div>
+  </section>
+
+  <!-- ════════════════════════ MARQUEE BAND ════════════════════════ -->
+  <section class="marquee-section">
+    <div class="marquee-track">
+      <span class="marquee-item">Insurance <span class="marquee-dot"></span></span>
+      <span class="marquee-item">Reinvented <span class="marquee-dot"></span></span>
+      <span class="marquee-item">Technology <span class="marquee-dot"></span></span>
+      <span class="marquee-item">Innovation <span class="marquee-dot"></span></span>
+      <span class="marquee-item">Automation <span class="marquee-dot"></span></span>
+      <span class="marquee-item">Intelligence <span class="marquee-dot"></span></span>
+      <span class="marquee-item">Insurance <span class="marquee-dot"></span></span>
+      <span class="marquee-item">Reinvented <span class="marquee-dot"></span></span>
+      <span class="marquee-item">Technology <span class="marquee-dot"></span></span>
+      <span class="marquee-item">Innovation <span class="marquee-dot"></span></span>
+      <span class="marquee-item">Automation <span class="marquee-dot"></span></span>
+      <span class="marquee-item">Intelligence <span class="marquee-dot"></span></span>
+    </div>
+  </section>
+
+  <!-- ════════════════════════ WHY SECTION ════════════════════════ -->
+  <section class="section-light" id="why">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-number">01</span>
+        <p class="section-eyebrow reveal">Why Vita Virtues</p>
+        <h2 class="section-headline reveal">The numbers speak<br />for themselves.</h2>
+        <div class="section-rule reveal"></div>
+      </div>
+      <div class="stats-bento">
+        <div class="stat-card reveal" data-delay="0">
+          <span class="stat-number" data-target="15">0</span><span class="stat-unit">s</span>
+          <p class="stat-desc">Average quote time across all products and insurers</p>
+        </div>
+        <div class="stat-card reveal" data-delay="1">
+          <span class="stat-number" data-target="98">0</span><span class="stat-unit">%</span>
+          <p class="stat-desc">Quote accuracy verified against manual underwriting</p>
+        </div>
+        <div class="stat-card reveal" data-delay="2">
+          <span class="stat-number" data-target="10">0</span><span class="stat-unit">x</span>
+          <p class="stat-desc">Faster than traditional quoting methods</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ════════════════════════ PARTNERS ════════════════════════ -->
+  <section class="partners-section">
+    <div class="container">
+      <p class="partners-label reveal">Trusted by industry leaders</p>
+      <div class="logo-marquee-wrapper">
+        <div class="logo-marquee">
+          <div class="partner-logo">MedGulf</div>
+          <div class="partner-logo">Nasco</div>
+          <div class="partner-logo">ACE Gallagher</div>
+          <div class="partner-logo">AXA</div>
+          <div class="partner-logo">MetLife</div>
+          <div class="partner-logo">Allianz</div>
+          <div class="partner-logo">MedGulf</div>
+          <div class="partner-logo">Nasco</div>
+          <div class="partner-logo">ACE Gallagher</div>
+          <div class="partner-logo">AXA</div>
+          <div class="partner-logo">MetLife</div>
+          <div class="partner-logo">Allianz</div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ════════════════════════ PRODUCTS ════════════════════════ -->
+  <section class="section-dark" id="products">
+    <div class="container">
+      <div class="section-header light">
+        <span class="section-number">02</span>
+        <p class="section-eyebrow reveal">Our Products</p>
+        <h2 class="section-headline reveal">Powerful tools.<br />Effortless experience.</h2>
+        <div class="section-rule reveal"></div>
+      </div>
+
+      <div class="product-tabs reveal">
+        <button class="product-tab active" data-product="saleslabb">SalesLabb</button>
+        <button class="product-tab" data-product="vviportal">VVIPortal</button>
+      </div>
+
+      <!-- SalesLabb Panel -->
+      <div class="product-panel active" id="panel-saleslabb">
+        <div class="product-info">
+          <h3 class="product-title">SalesLabb.<br /><span class="gold-text">Your unfair advantage.</span></h3>
+          <p class="product-desc">Review the entire market and deliver professionally tailored proposals — instantly.
+          </p>
+          <ul class="product-features">
+            <li>
+              <div class="feature-icon-wrap">
+                <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5">
+                  <path d="M13 2L3 14h9l-1 8 10-12h-9l1-8z" stroke-linecap="round" stroke-linejoin="round" />
+                </svg>
+              </div>
+              <div>
+                <strong>Workflow Management</strong>
+                <span>Automate your entire sales pipeline from inquiry to policy.</span>
+              </div>
+            </li>
+            <li>
+              <div class="feature-icon-wrap">
+                <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5">
+                  <path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8Z" stroke-linecap="round"
+                    stroke-linejoin="round" />
+                  <path d="M14 2v6h6" stroke-linecap="round" stroke-linejoin="round" />
+                  <path d="M16 13H8" stroke-linecap="round" stroke-linejoin="round" />
+                  <path d="M16 17H8" stroke-linecap="round" stroke-linejoin="round" />
+                  <path d="M10 9H8" stroke-linecap="round" stroke-linejoin="round" />
+                </svg>
+              </div>
+              <div>
+                <strong>Smart Document Engine</strong>
+                <span>Generate comparison sheets and proposals in seconds, not hours.</span>
+              </div>
+            </li>
+            <li>
+              <div class="feature-icon-wrap">
+                <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5">
+                  <path d="M21.5 2v6h-6M2.5 22v-6h6M2 11.5a10 10 0 0 1 18.8-4.3M22 12.5a10 10 0 0 1-18.8 4.2"
+                    stroke-linecap="round" stroke-linejoin="round" />
+                </svg>
+              </div>
+              <div>
+                <strong>Real-time Market Sync</strong>
+                <span>Live rates and products from every insurer, always current.</span>
+              </div>
+            </li>
+          </ul>
+          <a href="#demo" class="btn btn-gold">
+            <span>See SalesLabb in Action</span>
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
+              stroke-linecap="round" stroke-linejoin="round">
+              <path d="M5 12h14" />
+              <path d="m12 5 7 7-7 7" />
+            </svg>
+          </a>
+        </div>
+        <div class="product-visual">
+          <div class="product-mockup">
+            <div class="pm-header">
+              <div class="pm-avatar"></div>
+              <div class="pm-meta">
+                <div class="pm-name"></div>
+                <div class="pm-role"></div>
+              </div>
+              <div class="pm-badge">Live</div>
+            </div>
+            <div class="pm-metrics">
+              <div class="pm-metric">
+                <div class="pm-metric-label">Quotes Generated</div>
+                <div class="pm-metric-value">1,248</div>
+                <div class="pm-metric-bar">
+                  <div class="pm-bar-fill" style="width:85%"></div>
+                </div>
+              </div>
+              <div class="pm-metric">
+                <div class="pm-metric-label">Avg Response Time</div>
+                <div class="pm-metric-value">12s</div>
+                <div class="pm-metric-bar">
+                  <div class="pm-bar-fill" style="width:92%"></div>
+                </div>
+              </div>
+              <div class="pm-metric">
+                <div class="pm-metric-label">Market Coverage</div>
+                <div class="pm-metric-value">98%</div>
+                <div class="pm-metric-bar">
+                  <div class="pm-bar-fill" style="width:98%"></div>
+                </div>
+              </div>
+            </div>
+            <div class="pm-quote-list">
+              <div class="pm-quote-item">
+                <div class="pm-q-insurer"></div>
+                <div class="pm-q-premium">$2,450</div>
+                <div class="pm-q-status best">Best</div>
+              </div>
+              <div class="pm-quote-item">
+                <div class="pm-q-insurer"></div>
+                <div class="pm-q-premium">$2,780</div>
+                <div class="pm-q-status"></div>
+              </div>
+              <div class="pm-quote-item">
+                <div class="pm-q-insurer"></div>
+                <div class="pm-q-premium">$3,120</div>
+                <div class="pm-q-status"></div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- VVIPortal Panel -->
+      <div class="product-panel" id="panel-vviportal">
+        <div class="product-info">
+          <h3 class="product-title">VVIPortal.<br /><span class="gold-text">Control, simplified.</span></h3>
+          <p class="product-desc">The out-of-the-box broker portal with enterprise-grade data management and compliance
+            built in.</p>
+          <ul class="product-features">
+            <li>
+              <div class="feature-icon-wrap">
+                <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5">
+                  <rect width="18" height="11" x="3" y="11" rx="2" ry="2" />
+                  <path d="M7 11V7a5 5 0 0 1 10 0v4" />
+                </svg>
+              </div>
+              <div>
+                <strong>Bank-level Encryption</strong>
+                <span>Your client data, always protected with end-to-end encryption.</span>
+              </div>
+            </li>
+            <li>
+              <div class="feature-icon-wrap">
+                <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5">
+                  <path d="M3 3v18h18" stroke-linecap="round" stroke-linejoin="round" />
+                  <path d="m19 9-5 5-4-4-3 3" stroke-linecap="round" stroke-linejoin="round" />
+                </svg>
+              </div>
+              <div>
+                <strong>Application Management</strong>
+                <span>Track every policy lifecycle from submission to renewal.</span>
+              </div>
+            </li>
+            <li>
+              <div class="feature-icon-wrap">
+                <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5">
+                  <circle cx="12" cy="12" r="10" />
+                  <path
+                    d="M2 12h20M12 2a15.3 15.3 0 0 1 4 10 15.3 15.3 0 0 1-4 10 15.3 15.3 0 0 1-4-10 15.3 15.3 0 0 1 4-10z" />
+                </svg>
+              </div>
+              <div>
+                <strong>Broker Portal</strong>
+                <span>White-label ready. Deploy your branded portal instantly.</span>
+              </div>
+            </li>
+          </ul>
+          <a href="#demo" class="btn btn-gold">
+            <span>Explore VVIPortal</span>
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
+              stroke-linecap="round" stroke-linejoin="round">
+              <path d="M5 12h14" />
+              <path d="m12 5 7 7-7 7" />
+            </svg>
+          </a>
+        </div>
+        <div class="product-visual">
+          <div class="product-mockup portal">
+            <div class="pm-header">
+              <div class="pm-avatar portal-av"></div>
+              <div class="pm-meta">
+                <div class="pm-name"></div>
+                <div class="pm-role"></div>
+              </div>
+              <div class="pm-badge portal-badge">Portal</div>
+            </div>
+            <div class="pm-portal-grid">
+              <div class="portal-card">
+                <div class="portal-icon">🛡️</div>
+                <div class="portal-label">Active Policies</div>
+                <div class="portal-count">342</div>
+              </div>
+              <div class="portal-card">
+                <div class="portal-icon">📋</div>
+                <div class="portal-label">Pending Review</div>
+                <div class="portal-count">18</div>
+              </div>
+              <div class="portal-card">
+                <div class="portal-icon">✅</div>
+                <div class="portal-label">Approved Today</div>
+                <div class="portal-count">27</div>
+              </div>
+              <div class="portal-card">
+                <div class="portal-icon">🔄</div>
+                <div class="portal-label">Renewals Due</div>
+                <div class="portal-count">56</div>
+              </div>
+            </div>
+            <div class="pm-compliance">
+              <div class="compliance-badge">🔒 SOC 2 Compliant</div>
+              <div class="compliance-badge">🔒 GDPR Ready</div>
+              <div class="compliance-badge">🔒 256-bit AES</div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ════════════════════════ CASE STUDIES ════════════════════════ -->
+  <section class="section-light" id="results">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-number">03</span>
+        <p class="section-eyebrow reveal">Case Studies</p>
+        <h2 class="section-headline reveal">Real results.<br />Real impact.</h2>
+        <div class="section-rule reveal"></div>
+      </div>
+      <div class="cases-grid">
+        <div class="case-card reveal" data-delay="0">
+          <div class="case-tag">Insurance Company</div>
+          <h3 class="case-title">Digitizing underwriting for a leading regional insurer</h3>
+          <p class="case-excerpt">Replaced a 45-minute manual workflow with an automated system that delivers accurate
+            quotes in seconds — reducing operational costs by 60%.</p>
+          <div class="case-metrics">
+            <div class="case-metric">
+              <span class="cm-value">60%</span>
+              <span class="cm-label">Cost Reduction</span>
+            </div>
+            <div class="case-metric">
+              <span class="cm-value">15s</span>
+              <span class="cm-label">Quote Time</span>
+            </div>
+          </div>
+          <a href="#" class="case-link">Read the full story <span>→</span></a>
+        </div>
+        <div class="case-card reveal" data-delay="1">
+          <div class="case-tag">Intermediary</div>
+          <h3 class="case-title">From 2 hours to 15 seconds: a broker's transformation</h3>
+          <p class="case-excerpt">A mid-market brokerage deployed SalesLabb and cut their quote turnaround by 99.8%,
+            winning 3x more clients in the first quarter.</p>
+          <div class="case-metrics">
+            <div class="case-metric">
+              <span class="cm-value">99.8%</span>
+              <span class="cm-label">Time Saved</span>
+            </div>
+            <div class="case-metric">
+              <span class="cm-value">3x</span>
+              <span class="cm-label">Client Growth</span>
+            </div>
+          </div>
+          <a href="#" class="case-link">Read the full story <span>→</span></a>
+        </div>
+        <div class="case-card reveal" data-delay="2">
+          <div class="case-tag">Enterprise</div>
+          <h3 class="case-title">Unifying data across 12 insurer integrations</h3>
+          <p class="case-excerpt">VVIPortal consolidated fragmented data streams into a single source of truth, enabling
+            real-time compliance reporting across all markets.</p>
+          <div class="case-metrics">
+            <div class="case-metric">
+              <span class="cm-value">12</span>
+              <span class="cm-label">Integrations</span>
+            </div>
+            <div class="case-metric">
+              <span class="cm-value">100%</span>
+              <span class="cm-label">Compliance</span>
+            </div>
+          </div>
+          <a href="#" class="case-link">Read the full story <span>→</span></a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ════════════════════════ TESTIMONIALS ════════════════════════ -->
+  <section class="section-dark" id="testimonials">
+    <div class="container">
+      <div class="section-header light">
+        <span class="section-number">04</span>
+        <p class="section-eyebrow reveal">Testimonials</p>
+        <h2 class="section-headline reveal">Trusted by the<br />industry's best.</h2>
+        <div class="section-rule reveal"></div>
+      </div>
+      <div class="testimonials-grid">
+        <div class="testimonial-card reveal" data-delay="0">
+          <div class="testimonial-stars"><span>★</span><span>★</span><span>★</span><span>★</span><span>★</span></div>
+          <p class="testimonial-quote">"SalesLabb transformed our operations entirely. What used to take our team hours
+            now takes seconds. The accuracy of the quotes is remarkable."</p>
+          <div class="testimonial-author">
+            <div class="testimonial-avatar" style="--av-color: var(--gold);">AK</div>
+            <div>
+              <div class="testimonial-name">Ahmad Khalil</div>
+              <div class="testimonial-role">CEO, Regional Insurance Group</div>
+            </div>
+          </div>
+        </div>
+        <div class="testimonial-card reveal" data-delay="1">
+          <div class="testimonial-stars"><span>★</span><span>★</span><span>★</span><span>★</span><span>★</span></div>
+          <p class="testimonial-quote">"The VVIPortal gave us compliance peace of mind we never had before. Real-time
+            reporting across all our markets — it's a game changer."</p>
+          <div class="testimonial-author">
+            <div class="testimonial-avatar" style="--av-color: #5B8A72;">SR</div>
+            <div>
+              <div class="testimonial-name">Sarah Reeves</div>
+              <div class="testimonial-role">COO, Meridian Brokers</div>
+            </div>
+          </div>
+        </div>
+        <div class="testimonial-card reveal" data-delay="2">
+          <div class="testimonial-stars"><span>★</span><span>★</span><span>★</span><span>★</span><span>★</span></div>
+          <p class="testimonial-quote">"We tripled our client acquisition in one quarter after implementing SalesLabb.
+            The ROI is undeniable — this is the future of broking."</p>
+          <div class="testimonial-author">
+            <div class="testimonial-avatar" style="--av-color: #A0785A;">MH</div>
+            <div>
+              <div class="testimonial-name">Marc Haddad</div>
+              <div class="testimonial-role">Managing Director, Atlas Insurance</div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ════════════════════════ MANIFESTO / ABOUT ════════════════════════ -->
+  <section class="manifesto" id="about">
+    <div class="manifesto-inner">
+      <p class="section-eyebrow light reveal">Our Manifesto</p>
+      <h2 class="manifesto-headline reveal">We believe insurance should<br /><span class="gold-text">empower, not
+          complicate.</span></h2>
+      <p class="manifesto-body reveal">Vita Virtues is pioneering the interconnected insurance ecosystem — where
+        technology, trust, and human empathy converge to create something extraordinary. We're not here to iterate on
+        the old. We're here to build the new.</p>
+      <a href="#demo" class="btn btn-gold-outline reveal">
+        <span>Start Your Journey</span>
+        <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
+          stroke-linecap="round" stroke-linejoin="round">
+          <path d="M5 12h14" />
+          <path d="m12 5 7 7-7 7" />
+        </svg>
+      </a>
+    </div>
+  </section>
+
+  <!-- ════════════════════════ DEMO FORM ════════════════════════ -->
+  <section class="section-light" id="demo">
+    <div class="container">
+      <div class="demo-wrapper">
+        <div class="demo-info">
+          <div class="section-header">
+            <span class="section-number">05</span>
+            <h2 class="section-headline reveal">Ready to see<br />the future?</h2>
+            <div class="section-rule reveal"></div>
+          </div>
+          <p class="demo-desc reveal">Book a personalized demo and discover how Vita Virtues can transform your
+            insurance operations.</p>
+        </div>
+        <form class="demo-form reveal" id="demoForm">
+          <div class="form-group">
+            <input type="text" id="demoName" placeholder=" " required />
+            <label for="demoName">Full Name</label>
+          </div>
+          <div class="form-group">
+            <input type="email" id="demoEmail" placeholder=" " required />
+            <label for="demoEmail">Work Email</label>
+          </div>
+          <div class="form-group">
+            <input type="text" id="demoCompany" placeholder=" " />
+            <label for="demoCompany">Company Name</label>
+          </div>
+          <div class="form-group">
+            <select id="demoRole" required>
+              <option value="" disabled selected>I am a…</option>
+              <option value="broker">Insurance Broker</option>
+              <option value="insurer">Insurance Company</option>
+              <option value="intermediary">Intermediary</option>
+              <option value="other">Other</option>
+            </select>
+          </div>
+          <button type="submit" class="btn btn-gold btn-full">
+            <span>Request My Demo</span>
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
+              stroke-linecap="round" stroke-linejoin="round">
+              <path d="M5 12h14" />
+              <path d="m12 5 7 7-7 7" />
+            </svg>
+          </button>
+        </form>
+      </div>
+    </div>
+  </section>
+
+  <!-- ════════════════════════ FOOTER BRAND STATEMENT ════════════════════════ -->
+  <section class="footer-brand-section">
+    <div class="container">
+      <div class="footer-giant-text reveal">VITA VIRTUES</div>
+      <p class="footer-giant-sub reveal">Insurance, reinvented for the modern world.</p>
+      <a href="#demo" class="footer-giant-cta reveal">
+        <span>Get Started Today</span>
+        <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
+          stroke-linecap="round" stroke-linejoin="round">
+          <path d="M5 12h14" />
+          <path d="m12 5 7 7-7 7" />
+        </svg>
+      </a>
+    </div>
+  </section>
+
+  <!-- ════════════════════════ FOOTER ════════════════════════ -->
+  <footer class="footer">
+    <div class="container">
+      <!-- Newsletter -->
+      <div class="footer-newsletter">
+        <span class="footer-newsletter-label">Stay informed</span>
+        <form class="footer-newsletter-form" id="newsletterForm">
+          <input type="email" placeholder="Your email address" required />
+          <button type="submit">Subscribe</button>
+        </form>
+      </div>
+
+      <!-- Link grid -->
+      <div class="footer-grid">
+        <div class="footer-brand">
+          <a href="#" class="nav-logo footer-logo">
+            <img src="logo-mark.svg" alt="Vita Virtues" class="logo-icon">
+            <span class="logo-text">VITAVIRTUES</span>
+          </a>
+          <p class="footer-tagline">The intelligent insurtech platform empowering brokers and insurers worldwide.</p>
+        </div>
+        <div class="footer-col">
+          <h4>Products</h4>
+          <ul>
+            <li><a href="#products">SalesLabb</a></li>
+            <li><a href="#products">VVIPortal</a></li>
+            <li><a href="#">Integrations</a></li>
+            <li><a href="#">Pricing</a></li>
+          </ul>
+        </div>
+        <div class="footer-col">
+          <h4>Company</h4>
+          <ul>
+            <li><a href="#about">About Us</a></li>
+            <li><a href="#results">Case Studies</a></li>
+            <li><a href="#">Careers</a></li>
+            <li><a href="#">Blog</a></li>
+          </ul>
+        </div>
+        <div class="footer-col">
+          <h4>Connect</h4>
+          <ul>
+            <li><a href="mailto:info@vitavirtues.com">info@vitavirtues.com</a></li>
+            <li><a href="#">LinkedIn</a></li>
+            <li><a href="#">Twitter / X</a></li>
+            <li><a href="#">Support</a></li>
+          </ul>
+        </div>
+      </div>
+
+      <!-- Legal bottom bar -->
+      <div class="footer-bottom">
+        <p>&copy; 2026 Vita Virtues. All rights reserved.</p>
+        <div class="footer-legal">
+          <a href="#">Privacy Policy</a>
+          <a href="#">Terms of Service</a>
+          <a href="#">Cookie Policy</a>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+
+</html>
